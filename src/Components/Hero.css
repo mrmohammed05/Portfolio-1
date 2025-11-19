@@ -1,0 +1,165 @@
+:root {
+  --nav-height: 80px;
+}
+
+/* GRID */
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: calc(100vh - var(--nav-height));
+  width: 100%;
+  margin-top: var(--nav-height);
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  background: linear-gradient(135deg,#c9f2ff,#9ed7ff,#64b7ff);
+  padding: 80px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.hero-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("https://raw.githubusercontent.com/Anurag877/star-assets/main/stars.png");
+  background-size: cover;
+  opacity: .25;
+}
+
+.hero-content { z-index: 2; }
+
+.hello {
+  font-size: 34px;
+  color: black;
+}
+
+.title {
+  font-size: 60px;
+  color: black;
+  font-weight: 700;
+}
+
+.gradient-name {
+  background: linear-gradient(90deg,#0066ff,#00e0c3);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* TYPING */
+.typing-line {
+  font-size: 26px;
+  color: black;
+  margin-top: 10px;
+}
+
+.typing-role {
+  border-right: 2px solid black;
+  padding-right: 5px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { border-color: black; }
+  50% { border-color: transparent; }
+}
+
+/* PHOTO */
+.about-photo {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-top: -15px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* RIGHT SIDE */
+.hero-right {
+  background: white;
+  padding: 80px;
+  overflow-y: auto;
+}
+
+.about-title {
+  font-size: 44px;
+  font-weight: 800;
+}
+
+.highlight {
+  background: linear-gradient(90deg,#0066ff,#00e0c3);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.about-text {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ACCORDION DESIGN */
+.custom-acc-item {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #c7d8ff;
+  margin-top: 20px;
+  transition: 0.25s ease;
+}
+
+.custom-acc-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.custom-acc-btn {
+  background: #eef4ff;
+  color: #003d80;
+  font-weight: 700;
+  padding: 15px;
+}
+
+.custom-acc-btn:not(.collapsed) {
+  background: linear-gradient(135deg, #0066ff, #00e0c3);
+  color: white;
+}
+
+.custom-acc-body {
+  background: white;
+  padding: 18px;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .hero-left,
+  .hero-right {
+    padding: 40px;
+  }
+
+  .title { font-size: 46px; }
+}
+.contact-link {
+  color: #0066ff;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+  transition: 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #00b8d4;
+  text-decoration: underline;
+}

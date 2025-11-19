@@ -1,0 +1,24 @@
+/* global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+/* ensure bootstrap navbar default margin is removed */
+.navbar {
+  margin-bottom: 0 !important;
+}
+
+/* make sure content sits below fixed navbar.
+   If you adjust navbar height, update --nav-height in Hero.css */
+body {
+  padding-top: 72px; /* matches --nav-height used in Hero.css (72px) */
+}
